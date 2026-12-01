@@ -1,61 +1,5 @@
 [
   {
-    "id": "karuta-https-www-karuta-or-jp-cup-info-202611-19490",
-    "seriesId": "全国競技かるた岡山大会",
-    "name": "第16回全国競技かるた岡山大会",
-    "date": "2026-11-29",
-    "venue": "岡山市総合文化体育館武道場",
-    "prefecture": "",
-    "ranks": [
-      "A",
-      "C"
-    ],
-    "officialDeadline": "2026-10-25",
-    "kokudaiDeadline": "2026-10-18",
-    "deadlineSourceUrl": "https://www.karuta.or.jp/cup-info/202611/19490/",
-    "deadlineSourceType": "official_page",
-    "documents": [
-      {
-        "label": "大会情報案内",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/10/第16回全国競技かるた岡山大会ABC級案内.docx"
-      },
-      {
-        "label": "参加申込書",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/10/（会名）第16回全国競技かるた岡山大会_参加申込書.xlsx"
-      }
-    ],
-    "sourceUrl": "https://www.karuta.or.jp/cup-info/202611/19490/",
-    "fetchedAt": "2026-11-28T23:44:04.512912+00:00"
-  },
-  {
-    "id": "karuta-https-www-karuta-or-jp-cup-info-202611-19716",
-    "seriesId": "全国競技かるた札幌大会",
-    "name": "第7回全国競技かるた札幌大会",
-    "date": "2026-11-29",
-    "venue": "札幌市白石区体育館",
-    "prefecture": "",
-    "ranks": [
-      "A",
-      "C"
-    ],
-    "officialDeadline": "2026-10-10",
-    "kokudaiDeadline": "2026-10-03",
-    "deadlineSourceUrl": "https://www.karuta.or.jp/cup-info/202611/19716/",
-    "deadlineSourceType": "official_page",
-    "documents": [
-      {
-        "label": "大会情報案内",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/10/261129【要項】全国競技かるた札幌大会AC級.pdf"
-      },
-      {
-        "label": "資料を確認する",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/10/261129【申込書】全国競技かるた札幌大会AC級.xlsx"
-      }
-    ],
-    "sourceUrl": "https://www.karuta.or.jp/cup-info/202611/19716/",
-    "fetchedAt": "2026-11-28T23:44:04.733941+00:00"
-  },
-  {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19727",
     "seriesId": "全国競技かるた愛知大会",
     "name": "第26回全国競技かるた愛知大会",
@@ -76,7 +20,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19727/",
-    "fetchedAt": "2026-11-28T23:44:04.070673+00:00"
+    "fetchedAt": "2026-12-01T08:34:52.682075+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19783",
@@ -103,7 +47,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19783/",
-    "fetchedAt": "2026-11-28T23:44:04.296933+00:00"
+    "fetchedAt": "2026-12-01T08:34:52.909626+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19730",
@@ -126,7 +70,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19730/",
-    "fetchedAt": "2026-11-28T23:44:03.391922+00:00"
+    "fetchedAt": "2026-12-01T08:34:51.980337+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19558",
@@ -149,7 +93,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19558/",
-    "fetchedAt": "2026-11-28T23:44:03.848454+00:00"
+    "fetchedAt": "2026-12-01T08:34:52.452750+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19757",
@@ -176,7 +120,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19757/",
-    "fetchedAt": "2026-11-28T23:44:02.221681+00:00"
+    "fetchedAt": "2026-12-01T08:34:50.796623+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19541",
@@ -203,7 +147,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19541/",
-    "fetchedAt": "2026-11-28T23:44:03.174061+00:00"
+    "fetchedAt": "2026-12-01T08:34:51.755728+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19720",
@@ -232,7 +176,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19720/",
-    "fetchedAt": "2026-11-28T23:44:01.622590+00:00"
+    "fetchedAt": "2026-12-01T08:34:50.168251+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19885",
@@ -261,7 +205,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19885/",
-    "fetchedAt": "2026-11-28T23:44:02.002264+00:00"
+    "fetchedAt": "2026-12-01T08:34:50.569551+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19725",
@@ -289,7 +233,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19725/",
-    "fetchedAt": "2026-11-28T23:44:01.011248+00:00"
+    "fetchedAt": "2026-12-01T08:34:49.538522+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-20027",
@@ -317,7 +261,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/20027/",
-    "fetchedAt": "2026-11-28T23:44:01.237142+00:00"
+    "fetchedAt": "2026-12-01T08:34:49.764314+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-20033",
@@ -348,7 +292,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/20033/",
-    "fetchedAt": "2026-11-28T23:44:00.621544+00:00"
+    "fetchedAt": "2026-12-01T08:34:49.130159+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-20038",
@@ -379,7 +323,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/20038/",
-    "fetchedAt": "2026-11-28T23:43:59.819071+00:00"
+    "fetchedAt": "2026-12-01T08:34:48.291783+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19959",
@@ -402,7 +346,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19959/",
-    "fetchedAt": "2026-11-28T23:44:00.402695+00:00"
+    "fetchedAt": "2026-12-01T08:34:48.903692+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19829",
@@ -429,7 +373,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19829/",
-    "fetchedAt": "2026-11-28T23:43:59.598759+00:00"
+    "fetchedAt": "2026-12-01T08:34:48.067036+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19831",
@@ -456,7 +400,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19831/",
-    "fetchedAt": "2026-11-28T23:43:59.380985+00:00"
+    "fetchedAt": "2026-12-01T08:34:47.813332+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19897",
@@ -483,7 +427,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19897/",
-    "fetchedAt": "2026-11-28T23:43:59.161737+00:00"
+    "fetchedAt": "2026-12-01T08:34:47.587604+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19889",
@@ -510,7 +454,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19889/",
-    "fetchedAt": "2026-11-28T23:43:58.091766+00:00"
+    "fetchedAt": "2026-12-01T08:34:46.480926+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20051",
@@ -533,7 +477,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20051/",
-    "fetchedAt": "2026-11-28T23:43:58.311975+00:00"
+    "fetchedAt": "2026-12-01T08:34:46.712035+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20044",
@@ -565,7 +509,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20044/",
-    "fetchedAt": "2026-11-28T23:43:58.532122+00:00"
+    "fetchedAt": "2026-12-01T08:34:46.938111+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19906",
@@ -590,7 +534,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19906/",
-    "fetchedAt": "2026-11-28T23:43:55.108561+00:00"
+    "fetchedAt": "2026-12-01T08:34:43.366054+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19901",
@@ -617,7 +561,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19901/",
-    "fetchedAt": "2026-11-28T23:43:56.206582+00:00"
+    "fetchedAt": "2026-12-01T08:34:44.516516+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19893",
@@ -645,7 +589,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19893/",
-    "fetchedAt": "2026-11-28T23:43:56.824842+00:00"
+    "fetchedAt": "2026-12-01T08:34:45.155673+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20054",
@@ -668,7 +612,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20054/",
-    "fetchedAt": "2026-11-28T23:43:57.043456+00:00"
+    "fetchedAt": "2026-12-01T08:34:45.385269+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20049",
@@ -699,7 +643,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20049/",
-    "fetchedAt": "2026-11-28T23:43:57.260191+00:00"
+    "fetchedAt": "2026-12-01T08:34:45.611093+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20040",
@@ -722,7 +666,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20040/",
-    "fetchedAt": "2026-11-28T23:43:57.477266+00:00"
+    "fetchedAt": "2026-12-01T08:34:45.840057+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19827",
@@ -749,7 +693,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19827/",
-    "fetchedAt": "2026-11-28T23:43:54.572639+00:00"
+    "fetchedAt": "2026-12-01T08:34:42.806836+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19823",
@@ -776,7 +720,61 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19823/",
-    "fetchedAt": "2026-11-28T23:43:54.352652+00:00"
+    "fetchedAt": "2026-12-01T08:34:42.337851+00:00"
+  },
+  {
+    "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20144",
+    "seriesId": "全国競技かるた大阪大会",
+    "name": "第108回全国競技かるた大阪大会",
+    "date": "2027-01-31",
+    "venue": "和宗総本山四天王寺本坊",
+    "prefecture": "",
+    "ranks": [
+      "A"
+    ],
+    "officialDeadline": "2027-01-02",
+    "kokudaiDeadline": "2026-12-26",
+    "deadlineSourceUrl": "https://www.karuta.or.jp/cup-info/202701/20144/",
+    "deadlineSourceType": "official_page",
+    "documents": [
+      {
+        "label": "大会情報案内",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第108回大阪大会AB級案内.docx"
+      },
+      {
+        "label": "参加申込書",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第108回大阪大会AB級参加申込書.xlsx"
+      }
+    ],
+    "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20144/",
+    "fetchedAt": "2026-12-01T08:34:42.581927+00:00"
+  },
+  {
+    "id": "karuta-https-www-karuta-or-jp-cup-info-202702-20146",
+    "seriesId": "全国競技かるた大阪大会",
+    "name": "第108回全国競技かるた大阪大会",
+    "date": "2027-02-11",
+    "venue": "兵庫県立総合体育館",
+    "prefecture": "兵庫県",
+    "ranks": [
+      "B"
+    ],
+    "officialDeadline": "2027-01-02",
+    "kokudaiDeadline": "2026-12-26",
+    "deadlineSourceUrl": "https://www.karuta.or.jp/cup-info/202702/20146/",
+    "deadlineSourceType": "official_page",
+    "documents": [
+      {
+        "label": "大会情報案内",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第108回大阪大会AB級案内.docx"
+      },
+      {
+        "label": "参加申込書",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第108回大阪大会AB級参加申込書.xlsx"
+      }
+    ],
+    "sourceUrl": "https://www.karuta.or.jp/cup-info/202702/20146/",
+    "fetchedAt": "2026-12-01T08:34:42.111000+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202702-19753",
@@ -801,6 +799,6 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202702/19753/",
-    "fetchedAt": "2026-11-28T23:43:54.133924+00:00"
+    "fetchedAt": "2026-12-01T08:34:41.884031+00:00"
   }
 ]
