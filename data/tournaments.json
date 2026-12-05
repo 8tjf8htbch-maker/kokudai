@@ -1,105 +1,5 @@
 [
   {
-    "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19730",
-    "seriesId": "全国競技かるた愛知大会",
-    "name": "第26回全国競技かるた愛知大会",
-    "date": "2026-12-06",
-    "venue": "尾張大國霊神社",
-    "prefecture": "",
-    "ranks": [
-      "A"
-    ],
-    "officialDeadline": "2026-10-12",
-    "kokudaiDeadline": "2026-10-05",
-    "deadlineSourceUrl": "https://www.karuta.or.jp/cup-info/202612/19730/",
-    "deadlineSourceType": "official_page",
-    "documents": [
-      {
-        "label": "大会情報案内",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/10/20261012-第26回愛知大会案内AB.pdf"
-      }
-    ],
-    "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19730/",
-    "fetchedAt": "2026-12-03T19:35:19.667840+00:00"
-  },
-  {
-    "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19558",
-    "seriesId": "全国競技かるた奈良大会",
-    "name": "第35回全国競技かるた奈良大会",
-    "date": "2026-12-06",
-    "venue": "東大寺本坊",
-    "prefecture": "",
-    "ranks": [
-      "A"
-    ],
-    "officialDeadline": null,
-    "kokudaiDeadline": null,
-    "deadlineSourceUrl": null,
-    "deadlineSourceType": "not_found",
-    "documents": [
-      {
-        "label": "大会情報案内",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/10/第３５回全国競技かる奈良大会.pdf"
-      }
-    ],
-    "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19558/",
-    "fetchedAt": "2026-12-03T19:35:20.161464+00:00"
-  },
-  {
-    "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19757",
-    "seriesId": "全国競技かるた大阪なにはえ大会",
-    "name": "第9回全国競技かるた大阪なにはえ大会",
-    "date": "2026-12-13",
-    "venue": "講道館 大阪国際柔道センター",
-    "prefecture": "",
-    "ranks": [
-      "A"
-    ],
-    "officialDeadline": "2026-11-15",
-    "kokudaiDeadline": "2026-11-08",
-    "deadlineSourceUrl": "https://www.karuta.or.jp/cup-info/202612/19757/",
-    "deadlineSourceType": "official_page",
-    "documents": [
-      {
-        "label": "大会情報案内",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/10/A_____.pdf"
-      },
-      {
-        "label": "参加申込書",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/10/A_______.xlsx"
-      }
-    ],
-    "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19757/",
-    "fetchedAt": "2026-12-03T19:35:18.407808+00:00"
-  },
-  {
-    "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19541",
-    "seriesId": "高松宮記念杯近江神宮全国大会",
-    "name": "第76回高松宮記念杯近江神宮全国大会",
-    "date": "2026-12-13",
-    "venue": "近江神宮勧学館、滋賀市民センター等",
-    "prefecture": "",
-    "ranks": [
-      "C"
-    ],
-    "officialDeadline": null,
-    "kokudaiDeadline": null,
-    "deadlineSourceUrl": null,
-    "deadlineSourceType": "not_found",
-    "documents": [
-      {
-        "label": "大会情報案内",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/10/R08.10-第76回高松宮大会-案内-（C級）-Google-ドキュメント.pdf"
-      },
-      {
-        "label": "申込書",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/10/第76回高松宮記念杯出場申込書-1.xlsx"
-      }
-    ],
-    "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19541/",
-    "fetchedAt": "2026-12-03T19:35:19.425217+00:00"
-  },
-  {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19720",
     "seriesId": "全国競技かるた山口大会",
     "name": "第14回全国競技かるた山口大会",
@@ -126,36 +26,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19720/",
-    "fetchedAt": "2026-12-03T19:35:17.219318+00:00"
-  },
-  {
-    "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19885",
-    "seriesId": "全国競技かるた北國大会",
-    "name": "第85回全国競技かるた北國大会",
-    "date": "2026-12-19",
-    "venue": "小松市武道館 柔道場",
-    "prefecture": "",
-    "ranks": [
-      "C",
-      "D",
-      "E"
-    ],
-    "officialDeadline": "2026-11-07",
-    "kokudaiDeadline": "2026-10-31",
-    "deadlineSourceUrl": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/11/第85回北國大会開催案内CDE級.docx",
-    "deadlineSourceType": "primary_document",
-    "documents": [
-      {
-        "label": "大会情報案内",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/11/第85回北國大会開催案内CDE級.docx"
-      },
-      {
-        "label": "申込書",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/11/第85回北國大会参加申込書CDE級.xlsx"
-      }
-    ],
-    "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19885/",
-    "fetchedAt": "2026-12-03T19:35:17.650688+00:00"
+    "fetchedAt": "2026-12-05T01:01:39.064186+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19725",
@@ -183,7 +54,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19725/",
-    "fetchedAt": "2026-12-03T19:35:16.539085+00:00"
+    "fetchedAt": "2026-12-05T01:01:38.460204+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-20027",
@@ -211,7 +82,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/20027/",
-    "fetchedAt": "2026-12-03T19:35:16.783551+00:00"
+    "fetchedAt": "2026-12-05T01:01:38.679450+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-20033",
@@ -242,7 +113,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/20033/",
-    "fetchedAt": "2026-12-03T19:35:16.101217+00:00"
+    "fetchedAt": "2026-12-05T01:01:38.067741+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-20038",
@@ -273,7 +144,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/20038/",
-    "fetchedAt": "2026-12-03T19:35:15.283269+00:00"
+    "fetchedAt": "2026-12-05T01:01:37.276827+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19959",
@@ -296,7 +167,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19959/",
-    "fetchedAt": "2026-12-03T19:35:15.859906+00:00"
+    "fetchedAt": "2026-12-05T01:01:37.848458+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19829",
@@ -323,7 +194,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19829/",
-    "fetchedAt": "2026-12-03T19:35:15.035821+00:00"
+    "fetchedAt": "2026-12-05T01:01:37.058830+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19831",
@@ -350,7 +221,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19831/",
-    "fetchedAt": "2026-12-03T19:35:14.790914+00:00"
+    "fetchedAt": "2026-12-05T01:01:36.842059+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19897",
@@ -377,7 +248,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19897/",
-    "fetchedAt": "2026-12-03T19:35:14.542070+00:00"
+    "fetchedAt": "2026-12-05T01:01:36.624619+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19889",
@@ -404,7 +275,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19889/",
-    "fetchedAt": "2026-12-03T19:35:12.825082+00:00"
+    "fetchedAt": "2026-12-05T01:01:35.169167+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20156",
@@ -432,7 +303,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20156/",
-    "fetchedAt": "2026-12-03T19:35:13.337512+00:00"
+    "fetchedAt": "2026-12-05T01:01:35.602881+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20051",
@@ -455,7 +326,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20051/",
-    "fetchedAt": "2026-12-03T19:35:13.579226+00:00"
+    "fetchedAt": "2026-12-05T01:01:35.820004+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20044",
@@ -487,7 +358,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20044/",
-    "fetchedAt": "2026-12-03T19:35:13.818089+00:00"
+    "fetchedAt": "2026-12-05T01:01:36.036739+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19906",
@@ -512,7 +383,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19906/",
-    "fetchedAt": "2026-12-03T19:35:09.469779+00:00"
+    "fetchedAt": "2026-12-05T01:01:32.267878+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19901",
@@ -539,7 +410,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19901/",
-    "fetchedAt": "2026-12-03T19:35:10.723991+00:00"
+    "fetchedAt": "2026-12-05T01:01:32.903070+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19893",
@@ -567,7 +438,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19893/",
-    "fetchedAt": "2026-12-03T19:35:11.407159+00:00"
+    "fetchedAt": "2026-12-05T01:01:33.493674+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20054",
@@ -590,7 +461,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20054/",
-    "fetchedAt": "2026-12-03T19:35:11.652975+00:00"
+    "fetchedAt": "2026-12-05T01:01:33.721265+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20049",
@@ -621,7 +492,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20049/",
-    "fetchedAt": "2026-12-03T19:35:11.895588+00:00"
+    "fetchedAt": "2026-12-05T01:01:33.941045+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20040",
@@ -644,35 +515,35 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20040/",
-    "fetchedAt": "2026-12-03T19:35:12.140090+00:00"
+    "fetchedAt": "2026-12-05T01:01:34.161620+00:00"
   },
   {
-    "id": "karuta-https-www-karuta-or-jp-cup-info-202612-20160",
-    "seriesId": "藤原定家卿小倉百人一首撰定記念全国競技かるた京都大会",
-    "name": "藤原定家卿小倉百人一首撰定記念第78回全国競技かるた京都大会",
+    "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20185",
+    "seriesId": "全国競技かるた静岡大会",
+    "name": "第60回全国競技かるた静岡大会",
     "date": "2027-01-17",
-    "venue": "黄檗会館",
+    "venue": "藤枝市武道館第1道場",
     "prefecture": "",
     "ranks": [
-      "C",
-      "D"
+      "D",
+      "E"
     ],
-    "officialDeadline": "2026-12-12",
-    "kokudaiDeadline": "2026-12-05",
-    "deadlineSourceUrl": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第78回京都大会CDE級案内.pdf",
+    "officialDeadline": "2026-12-19",
+    "kokudaiDeadline": "2026-12-12",
+    "deadlineSourceUrl": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第60回静岡大会（DEF級、1月）.pdf",
     "deadlineSourceType": "primary_document",
     "documents": [
       {
         "label": "大会情報案内",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第78回京都大会CDE級案内.pdf"
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第60回静岡大会（DEF級、1月）.pdf"
       },
       {
-        "label": "参加申込書",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第78回京都大会CDE級申込書.xlsx"
+        "label": "申込書",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第60回静岡大会申込【DEF級】（○○会）.xlsx"
       }
     ],
-    "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/20160/",
-    "fetchedAt": "2026-12-03T19:35:18.163713+00:00"
+    "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20185/",
+    "fetchedAt": "2026-12-05T01:01:34.580656+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19827",
@@ -699,7 +570,59 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19827/",
-    "fetchedAt": "2026-12-03T19:35:08.866813+00:00"
+    "fetchedAt": "2026-12-05T01:01:31.724298+00:00"
+  },
+  {
+    "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20192",
+    "seriesId": "全国競技かるた鹿児島大会",
+    "name": "第46回全国競技かるた鹿児島大会",
+    "date": "2027-01-24",
+    "venue": "西原商会アリーナ",
+    "prefecture": "",
+    "ranks": [
+      "D",
+      "E"
+    ],
+    "officialDeadline": "2026-03-14",
+    "kokudaiDeadline": "2026-03-07",
+    "deadlineSourceUrl": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/46___________.docx",
+    "deadlineSourceType": "primary_document",
+    "documents": [
+      {
+        "label": "大会情報案内",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/46___________.docx"
+      },
+      {
+        "label": "申込書",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/46______DE____Ver2-.xlsx"
+      }
+    ],
+    "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20192/",
+    "fetchedAt": "2026-12-05T01:01:31.055491+00:00"
+  },
+  {
+    "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20189",
+    "seriesId": "全国競技かるた広島大会",
+    "name": "第35回全国競技かるた広島大会",
+    "date": "2027-01-24",
+    "venue": "シシンヨーオークアリーナ 呉市総合体育館",
+    "prefecture": "",
+    "ranks": [
+      "A",
+      "B"
+    ],
+    "officialDeadline": "2026-11-30",
+    "kokudaiDeadline": "2026-11-23",
+    "deadlineSourceUrl": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/261129_第35回広島大会案内.pdf",
+    "deadlineSourceType": "primary_document",
+    "documents": [
+      {
+        "label": "大会情報案内",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/261129_第35回広島大会案内.pdf"
+      }
+    ],
+    "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20189/",
+    "fetchedAt": "2026-12-05T01:01:31.507645+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19823",
@@ -726,7 +649,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19823/",
-    "fetchedAt": "2026-12-03T19:35:08.374838+00:00"
+    "fetchedAt": "2026-12-05T01:01:30.453340+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20151",
@@ -753,7 +676,34 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20151/",
-    "fetchedAt": "2026-12-03T19:35:08.622293+00:00"
+    "fetchedAt": "2026-12-05T01:01:30.673239+00:00"
+  },
+  {
+    "id": "karuta-https-www-karuta-or-jp-cup-info-202702-20183",
+    "seriesId": "全国競技かるた静岡大会",
+    "name": "第60回全国競技かるた静岡大会",
+    "date": "2027-02-11",
+    "venue": "藤枝市武道館第1道場",
+    "prefecture": "",
+    "ranks": [
+      "C"
+    ],
+    "officialDeadline": null,
+    "kokudaiDeadline": null,
+    "deadlineSourceUrl": null,
+    "deadlineSourceType": "not_found",
+    "documents": [
+      {
+        "label": "大会情報案内",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第60回静岡大会（ABC級）.pdf"
+      },
+      {
+        "label": "申込書",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第60回静岡大会申込【ABC級】（○○会）.xlsx"
+      }
+    ],
+    "sourceUrl": "https://www.karuta.or.jp/cup-info/202702/20183/",
+    "fetchedAt": "2026-12-05T01:01:30.011876+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202702-20146",
@@ -780,7 +730,34 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202702/20146/",
-    "fetchedAt": "2026-12-03T19:35:08.125931+00:00"
+    "fetchedAt": "2026-12-05T01:01:30.232593+00:00"
+  },
+  {
+    "id": "karuta-https-www-karuta-or-jp-cup-info-202702-20180",
+    "seriesId": "全国競技かるた静岡大会",
+    "name": "第60回全国競技かるた静岡大会",
+    "date": "2027-02-20",
+    "venue": "藤枝市武道館第1道場",
+    "prefecture": "",
+    "ranks": [
+      "B"
+    ],
+    "officialDeadline": null,
+    "kokudaiDeadline": null,
+    "deadlineSourceUrl": null,
+    "deadlineSourceType": "not_found",
+    "documents": [
+      {
+        "label": "大会情報案内",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第60回静岡大会（ABC級）.pdf"
+      },
+      {
+        "label": "申込書",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第60回静岡大会申込【ABC級】（○○会）.xlsx"
+      }
+    ],
+    "sourceUrl": "https://www.karuta.or.jp/cup-info/202702/20180/",
+    "fetchedAt": "2026-12-05T01:01:29.418891+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202702-19753",
@@ -805,6 +782,33 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202702/19753/",
-    "fetchedAt": "2026-12-03T19:35:07.884302+00:00"
+    "fetchedAt": "2026-12-05T01:01:27.760520+00:00"
+  },
+  {
+    "id": "karuta-https-www-karuta-or-jp-cup-info-202702-20176",
+    "seriesId": "全国競技かるた静岡大会",
+    "name": "第60回全国競技かるた静岡大会",
+    "date": "2027-02-21",
+    "venue": "藤枝市武道館第1道場",
+    "prefecture": "",
+    "ranks": [
+      "A"
+    ],
+    "officialDeadline": null,
+    "kokudaiDeadline": null,
+    "deadlineSourceUrl": null,
+    "deadlineSourceType": "not_found",
+    "documents": [
+      {
+        "label": "大会情報案内",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第60回静岡大会（ABC級）.pdf"
+      },
+      {
+        "label": "申込書",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第60回静岡大会申込【ABC級】（○○会）.xlsx"
+      }
+    ],
+    "sourceUrl": "https://www.karuta.or.jp/cup-info/202702/20176/",
+    "fetchedAt": "2026-12-05T01:01:28.676698+00:00"
   }
 ]
