@@ -1,33 +1,5 @@
 [
   {
-    "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19725",
-    "seriesId": "全国競技かるた山口大会",
-    "name": "第14回全国競技かるた山口大会",
-    "date": "2026-12-20",
-    "venue": "山口県立下関武道館",
-    "prefecture": "山口県",
-    "ranks": [
-      "A",
-      "B"
-    ],
-    "officialDeadline": null,
-    "kokudaiDeadline": null,
-    "deadlineSourceUrl": null,
-    "deadlineSourceType": "not_found",
-    "documents": [
-      {
-        "label": "大会情報案内",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/10/第14回全国競技かるた山口大会ご案内.docx"
-      },
-      {
-        "label": "参加申し込み書",
-        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/10/【所属会】第14回山口大会参加申込書.xlsx"
-      }
-    ],
-    "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19725/",
-    "fetchedAt": "2026-12-13T07:35:56.812598+00:00"
-  },
-  {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-20033",
     "seriesId": "奥の細道むすびの地全国競技かるた大垣大会",
     "name": "第14回奥の細道むすびの地全国競技かるた大垣大会",
@@ -56,7 +28,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/20033/",
-    "fetchedAt": "2026-12-13T07:35:56.427871+00:00"
+    "fetchedAt": "2026-12-17T22:11:08.281345+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-20038",
@@ -87,7 +59,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/20038/",
-    "fetchedAt": "2026-12-13T07:35:55.671516+00:00"
+    "fetchedAt": "2026-12-17T22:11:07.457748+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202612-19959",
@@ -110,7 +82,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202612/19959/",
-    "fetchedAt": "2026-12-13T07:35:56.206264+00:00"
+    "fetchedAt": "2026-12-17T22:11:08.058087+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19829",
@@ -137,7 +109,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19829/",
-    "fetchedAt": "2026-12-13T07:35:55.445577+00:00"
+    "fetchedAt": "2026-12-17T22:11:07.237073+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19831",
@@ -164,7 +136,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19831/",
-    "fetchedAt": "2026-12-13T07:35:55.230041+00:00"
+    "fetchedAt": "2026-12-17T22:11:07.011557+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19897",
@@ -191,7 +163,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19897/",
-    "fetchedAt": "2026-12-13T07:35:55.011514+00:00"
+    "fetchedAt": "2026-12-17T22:11:06.792345+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19889",
@@ -218,7 +190,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19889/",
-    "fetchedAt": "2026-12-13T07:35:53.589715+00:00"
+    "fetchedAt": "2026-12-17T22:11:05.316766+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20156",
@@ -246,7 +218,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20156/",
-    "fetchedAt": "2026-12-13T07:35:54.003032+00:00"
+    "fetchedAt": "2026-12-17T22:11:05.736671+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20051",
@@ -269,7 +241,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20051/",
-    "fetchedAt": "2026-12-13T07:35:54.218336+00:00"
+    "fetchedAt": "2026-12-17T22:11:05.960584+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20044",
@@ -301,7 +273,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20044/",
-    "fetchedAt": "2026-12-13T07:35:54.434046+00:00"
+    "fetchedAt": "2026-12-17T22:11:06.183850+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19906",
@@ -326,7 +298,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19906/",
-    "fetchedAt": "2026-12-13T07:35:50.788135+00:00"
+    "fetchedAt": "2026-12-17T22:11:02.047905+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19901",
@@ -353,7 +325,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19901/",
-    "fetchedAt": "2026-12-13T07:35:51.368648+00:00"
+    "fetchedAt": "2026-12-17T22:11:02.641982+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19893",
@@ -381,7 +353,35 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19893/",
-    "fetchedAt": "2026-12-13T07:35:51.941607+00:00"
+    "fetchedAt": "2026-12-17T22:11:03.223229+00:00"
+  },
+  {
+    "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20160",
+    "seriesId": "藤原定家卿小倉百人一首撰定記念全国競技かるた京都大会",
+    "name": "藤原定家卿小倉百人一首撰定記念第78回全国競技かるた京都大会",
+    "date": "2027-01-17",
+    "venue": "黄檗会館",
+    "prefecture": "",
+    "ranks": [
+      "C",
+      "D"
+    ],
+    "officialDeadline": "2026-12-12",
+    "kokudaiDeadline": "2026-12-05",
+    "deadlineSourceUrl": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第78回京都大会CDE級案内.pdf",
+    "deadlineSourceType": "primary_document",
+    "documents": [
+      {
+        "label": "大会情報案内",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第78回京都大会CDE級案内.pdf"
+      },
+      {
+        "label": "参加申込書",
+        "url": "https://www.karuta.or.jp/wp/wp-content/uploads/2026/12/第78回京都大会CDE級申込書.xlsx"
+      }
+    ],
+    "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20160/",
+    "fetchedAt": "2026-12-17T22:11:03.652424+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20054",
@@ -404,7 +404,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20054/",
-    "fetchedAt": "2026-12-13T07:35:52.158690+00:00"
+    "fetchedAt": "2026-12-17T22:11:03.874356+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20049",
@@ -435,7 +435,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20049/",
-    "fetchedAt": "2026-12-13T07:35:52.384222+00:00"
+    "fetchedAt": "2026-12-17T22:11:04.095924+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20040",
@@ -458,7 +458,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20040/",
-    "fetchedAt": "2026-12-13T07:35:52.605539+00:00"
+    "fetchedAt": "2026-12-17T22:11:04.321867+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20185",
@@ -486,7 +486,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20185/",
-    "fetchedAt": "2026-12-13T07:35:53.014198+00:00"
+    "fetchedAt": "2026-12-17T22:11:04.737378+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19827",
@@ -513,7 +513,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19827/",
-    "fetchedAt": "2026-12-13T07:35:50.247174+00:00"
+    "fetchedAt": "2026-12-17T22:11:01.499184+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20192",
@@ -541,7 +541,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20192/",
-    "fetchedAt": "2026-12-13T07:35:49.563840+00:00"
+    "fetchedAt": "2026-12-17T22:11:00.802262+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20189",
@@ -565,7 +565,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20189/",
-    "fetchedAt": "2026-12-13T07:35:50.022619+00:00"
+    "fetchedAt": "2026-12-17T22:11:01.274578+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20199",
@@ -593,7 +593,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20199/",
-    "fetchedAt": "2026-12-13T07:35:49.159370+00:00"
+    "fetchedAt": "2026-12-17T22:11:00.416965+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-19823",
@@ -620,7 +620,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/19823/",
-    "fetchedAt": "2026-12-13T07:35:47.966541+00:00"
+    "fetchedAt": "2026-12-17T22:10:59.207531+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20203",
@@ -647,7 +647,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20203/",
-    "fetchedAt": "2026-12-13T07:35:48.528825+00:00"
+    "fetchedAt": "2026-12-17T22:10:59.779268+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202701-20151",
@@ -674,7 +674,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202701/20151/",
-    "fetchedAt": "2026-12-13T07:35:48.750773+00:00"
+    "fetchedAt": "2026-12-17T22:11:00.000795+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202702-20183",
@@ -701,7 +701,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202702/20183/",
-    "fetchedAt": "2026-12-13T07:35:47.531410+00:00"
+    "fetchedAt": "2026-12-17T22:10:58.757092+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202702-20146",
@@ -728,7 +728,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202702/20146/",
-    "fetchedAt": "2026-12-13T07:35:47.748104+00:00"
+    "fetchedAt": "2026-12-17T22:10:58.977859+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202702-20180",
@@ -755,7 +755,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202702/20180/",
-    "fetchedAt": "2026-12-13T07:35:46.958414+00:00"
+    "fetchedAt": "2026-12-17T22:10:58.172504+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202702-19753",
@@ -780,7 +780,7 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202702/19753/",
-    "fetchedAt": "2026-12-13T07:35:45.495486+00:00"
+    "fetchedAt": "2026-12-17T22:10:56.854741+00:00"
   },
   {
     "id": "karuta-https-www-karuta-or-jp-cup-info-202702-20176",
@@ -807,6 +807,6 @@
       }
     ],
     "sourceUrl": "https://www.karuta.or.jp/cup-info/202702/20176/",
-    "fetchedAt": "2026-12-13T07:35:46.391959+00:00"
+    "fetchedAt": "2026-12-17T22:10:57.599770+00:00"
   }
 ]
